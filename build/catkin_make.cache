@@ -1,0 +1,2 @@
+aliausv_config
+-DCATKIN_DEVEL_PREFIX=/home/alia/aliausv_ws/devel -DCMAKE_INSTALL_PREFIX=/home/alia/aliausv_ws/install -G Unix Makefiles

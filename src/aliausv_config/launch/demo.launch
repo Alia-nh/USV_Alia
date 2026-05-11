@@ -1,0 +1,5 @@
+<launch>
+    <node type="rviz" name="rviz" pkg="rviz" args="-d $(find aliausv_config)/rviz/usv_simulation.rviz" />
+
+    <node pkg="aliausv_config" type="usv_node.py" name="usv_simulator" output="screen" cwd="node" />
+</launch>

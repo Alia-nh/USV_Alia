@@ -1,0 +1,8 @@
+prefix=/home/alia/aliausv_ws/devel
+
+Name: aliausv_config
+Description: Description of aliausv_config
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 
